@@ -152,4 +152,6 @@ The team generated **117 more service leads per month**. These are marketplace-w
 
 ---
 
-[Back to my portfolio](https://github.com/whoisrituraj) · [Subscription growth at SwoshsVPN](https://github.com/whoisrituraj/whoisrituraj/blob/main/SwoshsVPN.md) · [Parivar Mitra](https://github.com/whoisrituraj/parivar-mitra-android)
+[Worked example of a service funnel](https://github.com/whoisrituraj/product-management-playbook#2-metric-tree) · [Sample prioritization and roadmap](https://github.com/whoisrituraj/product-management-playbook#3-rice-prioritization)
+
+[Back to my portfolio](https://github.com/whoisrituraj) · [Subscription growth at SwoshsVPN](https://github.com/whoisrituraj/swoshsvpn) · [Parivar Mitra](https://github.com/whoisrituraj/parivar-mitra-android)
