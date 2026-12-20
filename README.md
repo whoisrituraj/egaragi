@@ -3,11 +3,17 @@
 **EGARAGI | Product and growth case study**  
 [Rituraj Srivastava](https://github.com/whoisrituraj) · [LinkedIn](https://www.linkedin.com/in/whoisrituraj/)
 
-At EGARAGI, our team more than doubled monthly active users in five months. For an automotive marketplace, the next question was whether more drivers were asking for service. Monthly service leads grew from **212 to 329**.
+A driver can install an automotive app, check a car’s value and leave without requesting a service. At EGARAGI, we needed to understand which actions showed that drivers were finding value and which ones generated demand for partners.
 
 ## My role
 
-I led a 15-person team across product, engineering, design, marketing, and operations. I managed paid acquisition and worked with partners including ENOC/Tasjeel.
+As **Product & Growth Marketing Manager**, I reported to the founder and owned product strategy, the roadmap and sprint priorities. I led a 15-person team across product, engineering, design, QA, marketing and operations.
+
+## How I set priorities
+
+- **Registration and onboarding.** I used GA4, Firebase and Amplitude to see where people stopped between installing the app, registering and submitting a lead. I used those findings to prioritize changes for upcoming sprints.
+- **Repeat use.** I compared retention after 1, 7 and 30 days. Drivers used our car and number plate valuation tools about 3,300 times a month. Those checks helped us understand usage, while service requests measured demand for partners.
+- **Service coverage.** I built partnerships across seven categories, including motor insurance with ESANAD and roadside assistance with TRUXX. I worked with Arabic-speaking teammates to localize app copy and user flows.
 
 ## What changed
 
@@ -19,13 +25,9 @@ I led a 15-person team across product, engineering, design, marketing, and opera
 
 Percentages are rounded. The five-month period applies to monthly active users.
 
-## How I read the results
+## What the numbers tell us
 
-**Acquisition.** The same Google Ads budget could bring in roughly twice as many installs at the lower cost per install. That tells us how efficiently we reached new users.
-
-**Engagement.** Monthly active users tell us how many people used the product. To understand whether new users kept coming back, I’d compare groups by signup date and check retention after 1, 7, and 30 days.
-
-**Service demand.** The marketplace received 117 more leads per month. A lead records interest. To measure completed jobs, I’d follow each request through provider response, booking, and service completion.
+The team brought in **117 more service leads per month**. The next question is how many turned into completed jobs. To answer it, I’d track provider responses, confirmed bookings and completed services for each group of requests.
 
 ## What I’d test next
 
