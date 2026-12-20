@@ -1,7 +1,7 @@
 # Garagi · Growing an automotive marketplace in the UAE
 
 **EGARAGI | Product and growth case study**  
-[Rituraj Srivastava](https://github.com/riturajbusiness) · [LinkedIn](https://www.linkedin.com/in/whoisrituraj/)
+[Rituraj Srivastava](https://github.com/whoisrituraj) · [LinkedIn](https://www.linkedin.com/in/whoisrituraj/)
 
 At EGARAGI, our team more than doubled monthly active users in five months. For an automotive marketplace, the next question was whether more drivers were asking for service. Monthly service leads grew from **212 to 329**.
 
