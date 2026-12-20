@@ -1,6 +1,6 @@
 # EGARAGI · Designing an automotive marketplace around driver needs
 
-**Product management case study**  
+**UAE automotive marketplace · 15-person team · 15,000 to 32,000 monthly active users in five months**  
 [Rituraj Srivastava](https://github.com/whoisrituraj) · [LinkedIn](https://www.linkedin.com/in/whoisrituraj/)
 
 A buyer might spend days comparing cars. A stranded driver needs to know whether help is on the way. Both use EGARAGI, but a longer session means very different things in those two situations.
@@ -10,6 +10,28 @@ That distinction shaped how I looked at the marketplace. For each journey, I wan
 ## My role
 
 As **Product & Growth Marketing Manager**, I reported to the founder, owned the roadmap and sprint priorities, and led a 15-person team across product, engineering, design, QA, marketing and operations. I also developed partnerships across seven service categories, including motor insurance with ESANAD and roadside assistance with TRUXX.
+
+## A decision about what to count
+
+Drivers used our car and plate valuation tools about **3,300 times a month**. It would have been easy to put those interactions and service inquiries into one demand figure. I kept them separate. A driver who leaves after getting a useful estimate may have finished the job. A partner still has nobody to call.
+
+<p align="center">
+<img src="marketplace.webp" width="28%" alt="EGARAGI marketplace with valuation shortcuts below the service categories"> &nbsp;
+<img src="car.png" width="28%" alt="Car valuation asks for brand, model, year and mileage"> &nbsp;
+<img src="plate.png" width="28%" alt="Plate valuation asks for emirate, digit count and number">
+</p>
+
+*Marketplace overview from EGARAGI’s product imagery. The two valuation screens are captures of the Flutter app rendered in a test environment.*
+
+### How I’d choose the next sprint
+
+| Driver’s goal | Signal I’d use | Decision it would inform |
+| --- | --- | --- |
+| Get a price estimate | Share of valuation starts that return an estimate | Fix missing model or plate options before adding another prompt. |
+| Find a service provider | Share of inquiries a partner can act on | If partners keep chasing missing details, improve the request form before buying more traffic. |
+| Get help on the road | Time from request to provider acceptance, including the share never accepted | If requests go unanswered, address coverage ahead of discovery. |
+
+**The trade-off.** A prompt to contact a seller could generate leads at the cost of a slower valuation. I’d test an optional action *after* showing the estimate. I’d keep it only if actionable inquiries per valuation start rose without reducing the share of drivers who got an estimate.
 
 ## What drivers can do
 
@@ -66,4 +88,4 @@ The team generated **117 more service leads per month**. These are marketplace-w
 
 ---
 
-This public case study describes product behavior and business outcomes. It contains no source code or customer records.
+[Back to my portfolio](https://github.com/whoisrituraj) · [Subscription growth at SwoshsVPN](https://github.com/whoisrituraj/whoisrituraj/blob/main/SwoshsVPN.md) · [Parivar Mitra](https://github.com/whoisrituraj/parivar-mitra-android)
