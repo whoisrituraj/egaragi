@@ -13,6 +13,14 @@ As **Product & Growth Marketing Manager**, I reported to the founder, owned the 
 
 ## EGARAGI in pictures
 
+### Website
+
+![EGARAGI UAE homepage with buy and rent tabs, filters for make, emirate and budget, and shortcuts to automotive services](egaragi-website.png)
+
+Buyers can narrow their search by make, emirate and budget. Drivers looking for a rental, spare parts, financing or an auction can go straight to those categories from the same page.
+
+### Mobile app
+
 <p align="center">
 <img src="v158-cover.jpg" width="30%" alt="EGARAGI automotive marketplace cover"> &nbsp;
 <img src="v158-marketplace.jpg" width="30%" alt="Marketplace home with service categories and recent listings"> &nbsp;
