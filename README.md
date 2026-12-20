@@ -11,6 +11,56 @@ That distinction shaped how I looked at the marketplace. For each journey, I wan
 
 As **Product & Growth Marketing Manager**, I reported to the founder, owned the roadmap and sprint priorities, and led a 15-person team across product, engineering, design, QA, marketing and operations. I also developed partnerships across seven service categories, including motor insurance with ESANAD and roadside assistance with TRUXX.
 
+## EGARAGI in pictures
+
+<p align="center">
+<img src="v158-cover.jpg" width="30%" alt="EGARAGI automotive marketplace cover"> &nbsp;
+<img src="v158-marketplace.jpg" width="30%" alt="Marketplace home with service categories and recent listings"> &nbsp;
+<img src="v158-roadside.jpg" width="30%" alt="Roadside assistance map with pickup and destination in Dubai">
+</p>
+
+*Version 1.5.8 promotional screenshots. Select an image to see it at full size.*
+
+<details>
+<summary><strong>Buying, selling and bidding</strong> · 4 screens</summary>
+
+A seller starts by choosing what to list. A buyer can compare asking prices, check monthly payments or join a live auction. Each path calls for a different measure of progress, from a published ad to a valid bid.
+
+<p align="center">
+<img src="v158-place-ad.jpg" width="22%" alt="Category selection for a new vehicle or number plate ad"> &nbsp;
+<img src="v158-buy-sell.jpg" width="22%" alt="Cars for sale with price, mileage and location"> &nbsp;
+<img src="v158-financing.jpg" width="22%" alt="Vehicle listings with financing terms and estimated installments"> &nbsp;
+<img src="v158-auctions.jpg" width="22%" alt="Live car auctions with options to join">
+</p>
+
+</details>
+
+<details>
+<summary><strong>Rentals, insurance and maintenance</strong> · 3 screens</summary>
+
+A rental customer can compare daily and monthly rates alongside mileage limits. An insurance customer needs to see whether a quote has arrived. A driver looking for a garage needs to know which one is open nearby.
+
+<p align="center">
+<img src="v158-rentals.jpg" width="30%" alt="Rental listings with daily and monthly prices and mileage limits"> &nbsp;
+<img src="v158-insurance.jpg" width="30%" alt="Insurance requests with pending and received quotes"> &nbsp;
+<img src="v158-garages.jpg" width="30%" alt="Garages with opening hours and neighborhoods">
+</p>
+
+</details>
+
+<details>
+<summary><strong>Spare parts, shipping and moving</strong> · 3 screens</summary>
+
+These directories share a layout so drivers can compare location and opening hours across categories. I’d look at how often a search leads to contact with an available provider.
+
+<p align="center">
+<img src="v158-spare-parts.jpg" width="30%" alt="Spare parts suppliers with opening hours"> &nbsp;
+<img src="v158-shipping.jpg" width="30%" alt="Car shipping companies with locations and availability"> &nbsp;
+<img src="v158-movers.jpg" width="30%" alt="Movers and packers with availability and favorites">
+</p>
+
+</details>
+
 ## A decision about what to count
 
 Drivers used our car and plate valuation tools about **3,300 times a month**. It would have been easy to put those interactions and service inquiries into one demand figure. I kept them separate. A driver who leaves after getting a useful estimate may have finished the job. A partner still has nobody to call.
