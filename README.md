@@ -9,7 +9,13 @@ That distinction shaped how I looked at the marketplace. For each journey, I wan
 
 ## My role
 
-As **Product & Growth Marketing Manager**, I reported to the founder, owned the roadmap and sprint priorities, and led a 15-person team across product, engineering, design, QA, marketing and operations. I also developed partnerships across seven service categories, including motor insurance with ESANAD and roadside assistance with TRUXX.
+As **Senior Project Manager** at EGARAGI (through December 2026), I reported to the founder, owned the roadmap and sprint priorities, and led a 15-person team across product, engineering, design, QA, marketing and operations. I also developed partnerships across seven service categories, including motor insurance with ESANAD and roadside assistance with TRUXX.
+
+### How I framed the roadmap
+
+For the team, a single engagement target would have made two very different journeys look alike. I prioritized onboarding and service inquiries, while tracking valuations separately. That gave engineering and operations distinct questions to investigate. Did the driver finish the request? Could the partner respond?
+
+The next decision I would make depends on that split. If requests stall before submission, I would simplify the form. If completed requests sit unanswered, I would work with partners on response times before buying more traffic.
 
 ## EGARAGI in pictures
 
